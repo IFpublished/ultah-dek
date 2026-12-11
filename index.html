@@ -1,0 +1,211 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Flash Sale 12.12 Dek</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Halaman ucapan ulang tahun bergaya flash sale 12.12 marketplace. Ada countdown, ticker promo, voucher lucu, dan produk Cowok Limited Edition. Tombol checkout memutar animasi pesanan, confetti, lalu menampilkan ucapan ulang tahun.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito:wght@500;800&display=swap">
+<style>
+[hidden]{display:none!important}body{margin:0}
+/* Layout: satu kolom ala halaman produk marketplace; ucapan muncul setelah checkout */
+:root{--bg:#d8204a;--bg2:#c01740;--card:#fffaf3;--ink:#3a0d1c;--muted:#8a5463;--pop:#ffd23f;--line:#f1d9d3;--mint:#2fbf8f}
+body{background:var(--bg) repeating-linear-gradient(-45deg,transparent 0 22px,var(--bg2) 22px 44px);background-size:62px 62px;animation:slide 3s linear infinite;color:var(--ink);font-family:Nunito,system-ui,sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden}
+@keyframes slide{to{background-position:62px 0}}
+.ticker{background:var(--pop);color:var(--ink);font-weight:800;white-space:nowrap;overflow:hidden;padding:7px 0;border-bottom:3px solid var(--ink);position:relative;z-index:2}
+#tk{display:flex;width:max-content}
+#tk span{flex:0 0 auto}
+main{max-width:420px;margin:0 auto;padding-block:20px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:16px;position:relative;z-index:1}
+h1,h2{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+header{text-align:center;color:var(--card)}
+h1{font-size:3.2rem;color:var(--pop);text-shadow:4px 4px 0 var(--ink);animation:wob 1.6s ease-in-out infinite}
+@keyframes wob{50%{transform:rotate(-2deg) scale(1.04)}}
+.timer{display:flex;justify-content:center;gap:8px;margin-top:12px;font-variant-numeric:tabular-nums}
+.timer span{background:var(--ink);border-radius:10px;padding:6px 0;width:68px;font-size:.75rem}
+.timer b{display:block;font-size:1.5rem;color:var(--pop)}
+.vouchers{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.v{flex:0 0 auto;background:var(--card);border:2px dashed var(--bg);border-radius:12px;padding:6px 12px;font-size:.8rem;line-height:1.3}
+.v b{display:block;color:var(--bg);font-size:.95rem}
+.card{background:var(--card);border-radius:20px;padding:20px;position:relative;box-shadow:0 6px 0 var(--ink)}
+.tag{position:absolute;top:-12px;right:14px;background:var(--pop);font-weight:800;font-size:.8rem;padding:4px 12px;border-radius:99px;border:2px solid var(--ink);animation:wob 1s ease-in-out infinite}
+.pic{display:block;width:150px;margin:4px auto 12px;animation:bounce 1.2s ease-in-out infinite}
+@keyframes bounce{50%{transform:translateY(-8px) rotate(3deg)}}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.badges span{font-size:.72rem;font-weight:800;padding:2px 8px;border-radius:6px;background:var(--bg);color:var(--card)}
+.badges span.g{background:var(--mint)}
+h2{font-size:1.6rem}
+.rate{font-size:.85rem;color:var(--muted)}
+.rate b{color:#e9a400}
+.price{font-weight:800;font-size:1.3rem;color:var(--bg);margin:6px 0}
+.price s{color:var(--muted);font-weight:500;font-size:.9rem;margin-right:8px}
+.price small{background:var(--bg);color:var(--card);font-size:.75rem;padding:2px 6px;border-radius:6px;margin-left:6px;vertical-align:middle}
+.stock{margin:10px 0 4px;font-size:.8rem;font-weight:800;color:var(--bg)}
+.bar{height:14px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:99%;background:repeating-linear-gradient(-45deg,var(--bg) 0 8px,#ff4d73 8px 16px);animation:slide 1s linear infinite;background-size:22px 22px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0 0;border-top:2px dashed var(--line);padding-top:12px;font-size:.92rem}
+dt{color:var(--muted)}dd{margin:0;font-weight:800}
+button{font:800 1.2rem Nunito,system-ui,sans-serif;border:3px solid var(--ink);border-radius:99px;padding:15px;background:var(--pop);color:var(--ink);cursor:pointer;box-shadow:0 5px 0 var(--ink);animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.04)}}
+button:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
+button:focus-visible{outline:3px solid var(--card);outline-offset:4px}
+.proc{text-align:center}
+.proc ol{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-direction:column;gap:8px;text-align:left}
+.proc li{opacity:.3;font-weight:800;transition:opacity .3s}
+.proc li.on{opacity:1}
+.proc li.on::before{content:"✅ "}
+.proc li:not(.on)::before{content:"⏳ "}
+.msg p{margin:12px 0 0}
+.msg .sign{text-align:right;font-weight:800;line-height:1.3}
+.msg .sign span{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:1.8rem;color:var(--bg)}
+.ok{display:inline-block;background:var(--mint);color:#fff;font-weight:800;font-size:.8rem;padding:3px 10px;border-radius:99px;margin-bottom:10px;animation:wob 1s ease-in-out infinite}
+.msg h2{color:var(--bg)}
+.floaty{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.floaty span{position:absolute;bottom:-40px;animation:up linear infinite;opacity:.8}
+@keyframes up{to{transform:translateY(-115vh) rotate(30deg)}}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important}}
+</style>
+
+<div class="ticker" aria-hidden="true"><div id="tk"><span></span><span></span></div></div>
+<div class="floaty" id="floaty" aria-hidden="true"></div>
+
+<main>
+  <header>
+    <h1>FLASH SALE 12.12</h1>
+    <div>Khusus untuk Savira Hasna Faradiba</div>
+    <div class="timer" id="timer"></div>
+  </header>
+
+  <div class="vouchers" id="shopV">
+    <div class="v"><b>Gratis Ongkir</b>ke hati, tanpa min. belanja</div>
+    <div class="v"><b>Cashback Peluk</b>100%, klaim kapan aja</div>
+    <div class="v"><b>Diskon Ngambek</b>5%, berlaku seumur hidup</div>
+  </div>
+
+  <div id="shop" class="card">
+    <span class="tag">🔥 Stok tinggal 1</span>
+    <svg class="pic" viewBox="0 0 120 120" role="img" aria-label="Kado berpita">
+      <rect x="18" y="52" width="84" height="58" rx="8" fill="#d8204a"/>
+      <rect x="12" y="38" width="96" height="20" rx="6" fill="#a8143a"/>
+      <rect x="52" y="38" width="16" height="72" fill="#ffd23f"/>
+      <path d="M60 38C40 8 18 22 34 36q8 6 26 2c18 4 26-2 26-2C102 22 80 8 60 38Z" fill="#ffd23f"/>
+    </svg>
+    <div class="badges"><span>Star Seller</span><span class="g">Gratis Ongkir</span><span>Original 100%</span></div>
+    <h2>Cowok Limited Edition</h2>
+    <div class="rate"><b>★★★★★</b> 5.0 · Terjual 0 (khusus kamu)</div>
+    <div class="price"><s>Rp999.999.999</s>Tak ternilai<small>-100%</small></div>
+    <div class="stock">Segera habis! Tinggal kamu yang belum checkout</div>
+    <div class="bar"><i></i></div>
+    <dl>
+      <dt>Pembeli</dt><dd>Dek (cuma kamu)</dd>
+      <dt>Pengiriman</dt><dd>Gak bisa COD</dd>
+      <dt>Garansi</dt><dd>Seumur hidup</dd>
+      <dt>Retur</dt><dd>Ditolak sistem</dd>
+    </dl>
+  </div>
+  <button id="buy">Checkout sekarang 🛒</button>
+
+  <div id="proc" class="card proc" hidden>
+    <h2>Memproses pesanan…</h2>
+    <ol>
+      <li>Pembayaran pakai sayang diterima</li>
+      <li>Dikemas pakai cinta</li>
+      <li>Dikirim ke hatimu</li>
+    </ol>
+  </div>
+
+  <article id="msg" class="card msg" hidden tabindex="-1">
+    <div class="ok">✅ PESANAN BERHASIL ✅</div>
+    <h2>HAPPY BIRTHDAY, SAVIRA SAYANGNYA MAS! 🎂🎉</h2>
+    <p>Selamat ulang tahun ya, dek, cintanya mas, kesayangannya mas, pelanggan VIP satu-satunya di hati mas 💖 Hari ini barang paling berharga se-marketplace resmi naik level umur!</p>
+    <p>Orang lain 12.12 sibuk berburu diskon, mas mah udah dapet yang gak pernah diskon: <b>kamu</b>. Limited edition, stok cuma satu, gak bisa di-COD, dan gak menerima retur (dari mas juga gak bakal).</p>
+    <p>Mas juga mau minta maaf. Maaf kalau mas sering kurang waktu buat kamu, chat dibales lama, telpon kepotong kerjaan. Maaf juga kalau mas sering marah-marahin kamu, padahal kamu cuma pengen diperhatiin. Seller-nya masih banyak kurangnya, tapi lagi belajar upgrade biar ratingnya gak turun di mata kamu 🥺</p>
+    <p>Makasih udah tetep milih mas, padahal di luar sana banyak promo yang lebih menggoda 😌 Semoga tahun ini kamu makin bahagia, makin sehat, rezekinya lancar, semua yang kamu semogakan dikabulin, dan ngambeknya dikurangin 5% aja, gak usah banyak-banyak.</p>
+    <p>Oh iya, satu lagi doa spesial: semoga di ulang tahunmu ini rezeki <b>mas</b> makin bertambah, <b>mas</b> juga makin sehat, makin ganteng, kerjaan <b>mas</b> lancar, gaji <b>mas</b> naik, biar keranjangnya cepet di-checkout. Aamiin paling kenceng 🤲😂</p>
+    <p>Mas sayang kamu, banget. Sementara kamu mas masukin wishlist sama keranjang dulu, checkout-nya nanti dulu yaaa, nunggu uangnya kekumpul 🤍</p>
+    <p class="sign">Dari seller kesayanganmu,<br><span>ICS</span></p>
+  </article>
+</main>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<script>
+const $ = id => document.getElementById(id);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const promo = '🔥 FLASH SALE 12.12 · 🎂 SPESIAL ULANG TAHUN DEK · 🚚 GRATIS ONGKIR KE HATI · 💸 CASHBACK PELUK 100% · ⚡ STOK TINGGAL 1 · ';
+const tkSpans = document.querySelectorAll('#tk span');
+tkSpans.forEach(s => s.textContent = promo);
+// geser pakai JS (bukan animasi CSS) biar Safari iPhone gak ngilangin teksnya
+let tkOff = 0, tkLast = performance.now();
+(function roll(t){
+  const w = tkSpans[0].offsetWidth;
+  tkOff -= (t - tkLast) * 0.06; tkLast = t;
+  if (w && tkOff <= -w) tkOff += w;
+  $('tk').style.marginLeft = tkOff + 'px';
+  requestAnimationFrame(roll);
+})(tkLast);
+
+const emo = ['💖','🎈','🎁','✨','💝','🛒','🎉'];
+for (let i = 0; i < 16; i++){
+  const s = document.createElement('span');
+  s.textContent = emo[i % emo.length];
+  s.style.left = Math.random()*100 + '%';
+  s.style.fontSize = (16 + Math.random()*20) + 'px';
+  s.style.animationDuration = (7 + Math.random()*8) + 's';
+  s.style.animationDelay = (-Math.random()*12) + 's';
+  $('floaty').append(s);
+}
+
+// 12 Des 00:00 waktu HP yang membuka
+const target = new Date(2026, 11, 12);
+function tick(){
+  const s = Math.floor((target - Date.now()) / 1000);
+  $('timer').innerHTML = s <= 0 ? '<b style="font-size:1.2rem;color:var(--pop)">Hari ini harinya! 🎉</b>' :
+    [[s/3600,'jam'],[s/60%60,'menit'],[s%60,'detik']]
+      .map(([v,l]) => `<span><b>${String(Math.floor(v)).padStart(2,'0')}</b>${l}</span>`).join('');
+}
+tick(); setInterval(tick, 1000);
+
+function confetti(ms){
+  if (reduce) return;
+  const c = $('fx'), x = c.getContext('2d');
+  c.width = innerWidth; c.height = innerHeight;
+  const cols = ['#ffd23f','#ffffff','#ff7aa2','#7ee0c3','#3a0d1c'];
+  const bits = Array.from({length:220}, () => ({
+    x:c.width/2, y:c.height*0.6, vx:(Math.random()-.5)*16, vy:-8-Math.random()*14,
+    a:Math.random()*6, s:6+Math.random()*6, col:cols[Math.random()*cols.length|0], h:Math.random()<.25
+  }));
+  const start = performance.now();
+  (function frame(t){
+    x.clearRect(0,0,c.width,c.height);
+    // 40% waktu terakhir: makin jarang yang muncul lagi dari atas, sisanya jatuh sampai habis
+    const keep = Math.min(1, Math.max(0, (ms - (t - start)) / (ms * 0.4)));
+    let alive = 0;
+    for (const b of bits){
+      if (b.dead) continue;
+      b.vy += .35; b.vx *= .99; b.x += b.vx; b.y += b.vy; b.a += .15;
+      if (b.y > c.height + 20){
+        if (Math.random() < keep){ b.y = -10; b.x = Math.random()*c.width; b.vy = 2 + Math.random()*3; }
+        else { b.dead = true; continue; }
+      }
+      alive++;
+      x.fillStyle = b.col;
+      if (b.h){ x.font = (b.s*2.4)+'px sans-serif'; x.fillText('💖', b.x, b.y); }
+      else x.fillRect(b.x + Math.sin(b.a)*6, b.y, b.s, b.s*0.6 + Math.sin(b.a)*3);
+    }
+    if (alive) requestAnimationFrame(frame);
+  })(start);
+}
+
+$('buy').onclick = () => {
+  $('shop').hidden = $('buy').hidden = $('shopV').hidden = true;
+  $('proc').hidden = false;
+  scrollTo(0,0);
+  const li = [...document.querySelectorAll('#proc li')];
+  li.forEach((el, i) => setTimeout(() => el.classList.add('on'), reduce ? 0 : 600 * (i + 1)));
+  setTimeout(() => {
+    $('proc').hidden = true;
+    $('msg').hidden = false;
+    $('msg').focus({preventScroll:true});
+    confetti(20000);
+  }, reduce ? 0 : 2400);
+};
+</script>
+</html>
